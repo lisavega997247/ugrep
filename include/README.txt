@@ -1,1 +1,1 @@
-RE/flex source code available from https://github.com/Genivia/RE-flex
+RE/flex library source code https://github.com/Genivia/RE-flex

@@ -22,7 +22,7 @@
 #   If both header file and library are found, shell commands
 #   'action-if-found' is run. If 'action-if-found' is not specified, the
 #   default action appends '-I${ZLIB_HOME}/include' to CPFLAGS, appends
-#   '-L$ZLIB_HOME}/lib' to LDFLAGS, prepends '-lz' to LIBS, and calls
+#   '-L${ZLIB_HOME}/lib' to LDFLAGS, prepends '-lz' to LIBS, and calls
 #   AC_DEFINE(HAVE_LIBZ). You should use autoheader to include a definition
 #   for this symbol in a config.h file. Sample usage in a C/C++ source is as
 #   follows:
